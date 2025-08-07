@@ -1,6 +1,6 @@
 # Wiki del Proyecto DGES
 
-## Esta wiki reúne toda la documentación del proyecto de rediseño y reestructuración del sitio institucional de la **Dirección General de Educación Superior (DGES)**.
+Esta wiki reúne toda la documentación del proyecto de rediseño y reestructuración del sitio institucional de la **Dirección General de Educación Superior (DGES)**.
 
 
 
