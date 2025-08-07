@@ -11,6 +11,9 @@
 * Navegación clara para la comunidad educativa.
 * Gestión de contenidos eficiente mediante WordPress.
 
+# Metodología de trabajo
+* El proyecto se desarrolla bajo un enfoque ágil, utilizando elementos de la metodología Scrum para organizar y gestionar el trabajo en equipo.
+Las tareas se planifican y distribuyen en sprints de 2 semanas, con reuniones de planificación, seguimiento y revisión al finalizar cada ciclo. Este enfoque nos permite mantener una mejora continua del producto, adaptarnos a nuevas necesidades y garantizar entregas iterativas que se alineen con los objetivos de la DGES.
 
 ## Documentación principal
 * [Informe Completo](https://docs.google.com/document/d/1KpV73_k7uw7i6QOOcmU0WQkYQcmuNzWLlzPVpqBA9o0/edit?usp=sharing)  
