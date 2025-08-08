@@ -2,7 +2,9 @@
 
 [Readme documentación](https://github.com/ispc-pasantia-2025/Documentacion)
 
-[Backlog](https://github.com/orgs/ispc-pasantia-2025/projects/1)
+[Backlog Github- Rediseño visual sitio de la DGES](https://github.com/orgs/ispc-pasantia-2025/projects/1)
+
+[Milestones](https://github.com/ispc-pasantia-2025/Documentacion/milestones)
 
 [Home](https://github.com/ispc-pasantia-2025/Documentacion/wiki)
 
