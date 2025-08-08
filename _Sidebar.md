@@ -1,3 +1,9 @@
+[Readme pasantía](https://github.com/ispc-pasantia-2025)
+
+[Readme documentación](https://github.com/ispc-pasantia-2025/Documentacion)
+
+[Backlog](https://github.com/orgs/ispc-pasantia-2025/projects/1)
+
 [Home](https://github.com/ispc-pasantia-2025/Documentacion/wiki)
 
 [Sprint 0](https://github.com/ispc-pasantia-2025/Documentacion/wiki/Sprint-0)
