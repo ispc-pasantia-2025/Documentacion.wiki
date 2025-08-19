@@ -25,3 +25,8 @@ Durante este sprint trabajamos los siguientes aspectos:
 ## Métricas del sprint:
 Gráfico Burndown Chart que muestra la evolución de la carga de trabajo diaria en horas, comparando la carga ideal con la carga real durante el sprint.
 ### [Burndown chart sprint 1](https://docs.google.com/spreadsheets/d/1irfCPQmI8QDhkpH1guDfV2wK96MiEXdqUFKYoMR6FNY/edit?usp=sharing)
+
+## Review 
+Reunión con el cliente: 19/08/2025
+Acta de Review:
+[Documento](https://docs.google.com/document/d/18DMBM9mhQnUVluFZXygD3kHeZlgGyzX8iJOzSFrVyyk/edit?usp=sharing)
