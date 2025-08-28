@@ -1,0 +1,33 @@
+# Listado de grabaciones
+
+A partir del **28/08/2025** se comenzarán a registrar en este apartado todas las grabaciones de las ceremonias de Scrum, con el fin de que el equipo, las profesoras y el área de pedagogía puedan acceder de manera organizada.
+
+---
+
+## Planning Sprint 2
+- **Fecha:** 28/08/2025  
+- **Participantes:** Todo el equipo 
+- [**Enlace a la grabación**](https://www.youtube.com/watch?v=U9uoUM19K3A)
+
+---
+
+## Daily Meetings
+- **Dailies fijas:** Lunes, Miércoles y Viernes – 14:30  
+- **Enlaces de grabaciones:**  
+  - fecha → [Link] 
+
+---
+
+## Sprint Review
+- **Fecha:** [xx/xx/2025]  
+- **Participantes:** [nombres]  
+- **Enlace a la grabación:** [Link]  
+
+---
+
+## Retrospectiva
+- **Fecha:** [xx/xx/2025]  
+- **Participantes:** [nombres]  
+- **Enlace a la grabación:** [Link]  
+
+
