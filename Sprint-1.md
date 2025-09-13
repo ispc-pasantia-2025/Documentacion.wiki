@@ -33,3 +33,4 @@ Reunión con el cliente: 19/08/2025
 ## Retrospective
 Reunión de equipo: 21/08/2025
 ### [PADLET](https://padlet.com/denissesabeff/retrospective-otsvokiv8sfgzj6j)
+### [PDF SP1](https://drive.google.com/file/d/13tjl-oGnhKPP2CLoQs7Vfty8KgQlDZ9b/view?usp=sharing)
