@@ -27,3 +27,4 @@ fecha a acordar
 
 ## Retrospective
 fecha a acordar
+### [PADLET](https://padlet.com/denissesabeff/retrospective-otsvokiv8sfgzj6j)
