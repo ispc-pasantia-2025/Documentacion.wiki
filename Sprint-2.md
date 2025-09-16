@@ -23,7 +23,8 @@ Gráfico Burndown Chart que muestra la evolución de la carga de trabajo diaria 
 ### [Sprint 2 - burndown chart](https://docs.google.com/spreadsheets/d/1XhzHingJ-nHcQJcyK6HhGszukMfUa6SHeUWQJvH3rs4/edit?usp=sharing)
 
 ## Review 
-fecha a acordar
+Reunión con el cliente: 16/08/2025
+### [Acta de review](https://docs.google.com/document/d/1HSovESSsGcCUIE9_d-slxhPOzN1JVseoau2YCSJi9So/edit?usp=sharing)
 
 ## Retrospective
 fecha a acordar
