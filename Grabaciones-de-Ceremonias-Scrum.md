@@ -31,7 +31,7 @@ A partir del **28/08/2025** se comenzarán a registrar en este apartado todas la
 ---
 
 ## Retrospectiva
-- **Fecha:** [16/09/2025]  
+- **Fecha:** 16/09/2025
 - **Participantes:** Nahuel Argandoña, Francisco Toro, Gonzalo Olmedo, Guadalupe Padín Rojas, Victoria Urcola, Cristian Vargas y Denisse Sabeff 
 - **Enlace a la grabación:** [Link](https://www.youtube.com/watch?v=K_F9IBu7Qyo)  
 
