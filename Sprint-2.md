@@ -27,5 +27,5 @@ Reunión con el cliente: 16/08/2025
 ### [Acta de review](https://docs.google.com/document/d/1HSovESSsGcCUIE9_d-slxhPOzN1JVseoau2YCSJi9So/edit?usp=sharing)
 
 ## Retrospective
-fecha a acordar
+Reunión de equipo: 16/08/2025
 ### [PADLET](https://padlet.com/denissesabeff/retrospective-otsvokiv8sfgzj6j)
