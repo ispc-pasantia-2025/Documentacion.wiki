@@ -23,10 +23,10 @@ A partir del **28/08/2025** se comenzarán a registrar en este apartado todas la
 
 ---
 
-## Sprint Review
-- **Fecha:** [xx/xx/2025]  
-- **Participantes:** [nombres]  
-- **Enlace a la grabación:** [Link]  
+## Sprint Review con el Cliente
+- **Fecha:** 16/09/2025  
+- **Participantes:** Nahuel Argandoña, Delfina Aricoma, Cristian Vargas, Victoria Urcola y Denisse Sabeff. Estuvieron presente las coordinadoras de las dos tecnicaturas, Yamil Alvarado (Tecnicatura Superior en Desarrollo Web y Aplicaciones Digitales) y Jorgelina G. Rodriguez (Tecnicatura Superior en Desarrollo de Software)
+- **Enlace a la grabación:** [Link](https://www.youtube.com/watch?v=0rlyh7tao7U)
 
 ---
 
