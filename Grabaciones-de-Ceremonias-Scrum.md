@@ -4,11 +4,16 @@ A partir del **28/08/2025** se comenzarán a registrar en este apartado todas la
 
 ---
 
-## Planning Sprint 2
+## Planning 
+### Sprint 2
 - **Fecha:** 28/08/2025  
 - **Participantes:** Todo el equipo 
 - [**Enlace a la grabación**](https://www.youtube.com/watch?v=U9uoUM19K3A)
 
+### Sprint 3
+- **Fecha:** 17/09/2025  
+- **Participantes:** Pamela Ponce, Delfina Aricoma, Nahuel Argandoña, Francisco Toro, Victoria Urcola, Cristian Vargas y Denisse Sabeff
+- [**Enlace a la grabación**](https://www.youtube.com/watch?v=Crd_7yZaPk4)
 ---
 
 ## Daily Meetings
