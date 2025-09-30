@@ -28,7 +28,9 @@ A partir del **28/08/2025** se comenzarán a registrar en este apartado todas la
   - 19/09/2025 → [enlace a la grabación](https://www.youtube.com/watch?v=JJf_QusGGDY)
   - 22/09/2025 → [enlace a la grabación](https://www.youtube.com/watch?v=aDyFCocWyKQ)
   - 24/09/2025 → [enlace a la grabación](https://www.youtube.com/watch?v=P-VKNqXxnNA)
-  - 26/09/2025 → [error de carga]()
+  - 26/09/2025 → [enlace a la grabación](https://www.youtube.com/watch?v=gazCtyZ35-s)
+  - 29/09/2025 → [enlace a la grabación](https://www.youtube.com/watch?v=01Z9HSKCYw0)
+
 
 ---
 
