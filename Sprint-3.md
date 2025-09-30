@@ -18,17 +18,17 @@ Rediseño de la seccion institucional de la DGES, destacando las secciones clave
 
 **Historia de usuario 3:** Como usuario visitante del sitio quiero visualizar las principales novedades de la DGES y acceder a un centro de noticias accesible y estandarizado para acceder a la información sobre las distintas actividades que se desarrollan en la DGES sin enfrentar barreras de accesibilidad o problemas de navegación.
 
-**Historia de usuario 4:** Como usuario visitante del sitio quiero visualizar de forma unificada la información institucional de la DGES para verla de manera clara, jerarquica y ordenada.
+**Historia de usuario 4:** Como usuario visitante del sitio quiero visualizar de forma unificada la información institucional de la DGES para verla de manera clara, jerárquica y ordenada.
 
 ## Métricas del sprint:
 Gráfico Burndown Chart que muestra la evolución de la carga de trabajo diaria en horas, comparando la carga ideal con la carga real durante el sprint.
 ### [Sprint 3 - burndown chart](https://docs.google.com/spreadsheets/d/15ykuvvzppKPxH3kfldas_hq22UnXngZlfS_L1SjImzc/edit?usp=sharing)
 
 ## Review 
-Reunión con el cliente: xx/xx/2025
-[Acta de review]
+Reunión con el cliente: 01/10/2025
+[Acta de review](https://docs.google.com/document/d/1Voqlvl6qIUABco7I_YJk3a63sGWAXxyVscp6TrcsNLA/edit?usp=sharing)
 
 ## Retrospective
-Reunión de equipo: xx/xx/2025
+Reunión de equipo: 01/10/2025
 [PDF]
 ### [PADLET](https://padlet.com/denissesabeff/retrospective-otsvokiv8sfgzj6j)
