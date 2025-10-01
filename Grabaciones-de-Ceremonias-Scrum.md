@@ -39,6 +39,10 @@ A partir del **28/08/2025** se comenzarán a registrar en este apartado todas la
 - **Participantes:** Nahuel Argandoña, Delfina Aricoma, Cristian Vargas, Victoria Urcola y Denisse Sabeff. Estuvieron presente las coordinadoras de las dos tecnicaturas, Yamil Alvarado (Tecnicatura Superior en Desarrollo Web y Aplicaciones Digitales) y Jorgelina G. Rodriguez (Tecnicatura Superior en Desarrollo de Software)
 - **Enlace a la grabación:** [Link](https://www.youtube.com/watch?v=0rlyh7tao7U)
 
+- **Fecha:** 01/10/2025  
+- **Participantes:** Delfina Aricoma - Nahuel Argandoña - Francisco Toro - Pamela Ponce - Gonzalo Olmedo, Cristian Vargas y Denisse Sabeff
+- **Enlace a la grabación:** [Link a agregar]()
+
 ---
 
 ## Retrospectiva
@@ -46,4 +50,7 @@ A partir del **28/08/2025** se comenzarán a registrar en este apartado todas la
 - **Participantes:** Nahuel Argandoña, Francisco Toro, Gonzalo Olmedo, Guadalupe Padín Rojas, Victoria Urcola, Cristian Vargas y Denisse Sabeff 
 - **Enlace a la grabación:** [Link](https://www.youtube.com/watch?v=K_F9IBu7Qyo)  
 
+- **Fecha:** 01/10/2025
+- **Participantes:** Nahuel Argandoña, Francisco Toro, Gonzalo Olmedo, Guadalupe Padín Rojas, Delfina Aricoma, Pamela Ponce y Denisse Sabeff 
+- **Enlace a la grabación:** [Link](https://www.youtube.com/watch?v=Av_kW4qCPpw)  
 
