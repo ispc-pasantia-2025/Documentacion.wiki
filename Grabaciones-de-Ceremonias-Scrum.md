@@ -41,7 +41,7 @@ A partir del **28/08/2025** se comenzarán a registrar en este apartado todas la
 
 - **Fecha:** 01/10/2025  
 - **Participantes:** Delfina Aricoma - Nahuel Argandoña - Francisco Toro - Pamela Ponce - Gonzalo Olmedo, Cristian Vargas y Denisse Sabeff
-- **Enlace a la grabación:** [Link a agregar]()
+- **Enlace a la grabación:** [Link](https://youtu.be/_xjvQoza5nE)
 
 ---
 
