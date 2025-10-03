@@ -17,8 +17,8 @@ A partir del **28/08/2025** se comenzarán a registrar en este apartado todas la
 
 ### Sprint 4
 - **Fecha:** 03/10/2025  
-- **Participantes:** Nahuel Argandoña, Gonzalo Olmedo, Victoria Urcola, Cristian Vargas y Denisse Sabeff
-- [**Enlace a la grabación**](https://www.youtube.com/watch?v=Crd_7yZaPk4)
+- **Participantes:** Nahuel Argandoña, Gonzalo Olmedo, Guadalupe Padín Rojas, Francisco Toro, Victoria Urcola, Cristian Vargas y Denisse Sabeff
+- [**Enlace a la grabación**](A cargar)
 ---
 
 ## Daily Meetings
