@@ -31,5 +31,5 @@ Reunión con el cliente: 01/10/2025
 
 ## Retrospective
 Reunión de equipo: 01/10/2025
-[PDF]
+### [PDF](https://drive.google.com/file/d/1kECfIQAlAvcN-pCcvO-DGSoKWuTo5s-H/view?usp=sharing)
 ### [PADLET](https://padlet.com/denissesabeff/retrospective-otsvokiv8sfgzj6j)
