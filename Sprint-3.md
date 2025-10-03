@@ -1,4 +1,4 @@
-# Objetivo del Sprint 2
+# Objetivo del Sprint 3
 Rediseño de la seccion institucional de la DGES, destacando las secciones clave del sitio para facilitar la navegación y aumentar la interacción del usuario con los contenidos más relevantes, investigar y recolectar información sobre la confección de las noticias del sitio y finalizar las tareas re-abiertas del sprint anterior
 
 
