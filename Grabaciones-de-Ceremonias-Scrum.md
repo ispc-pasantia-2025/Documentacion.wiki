@@ -18,7 +18,7 @@ A partir del **28/08/2025** se comenzarán a registrar en este apartado todas la
 ### Sprint 4
 - **Fecha:** 03/10/2025  
 - **Participantes:** Nahuel Argandoña, Gonzalo Olmedo, Guadalupe Padín Rojas, Francisco Toro, Victoria Urcola, Cristian Vargas y Denisse Sabeff
-- [**Enlace a la grabación**](A cargar)
+- [**Enlace a la grabación**](https://youtu.be/erVKba0W93I?si=5oyS-43IznGr1WQE)
 ---
 
 ## Daily Meetings
@@ -41,21 +41,21 @@ A partir del **28/08/2025** se comenzarán a registrar en este apartado todas la
 
 ## Sprint Review con el Cliente
 - **Fecha:** 16/09/2025  
-- **Participantes:** Nahuel Argandoña, Delfina Aricoma, Cristian Vargas, Victoria Urcola y Denisse Sabeff. Estuvieron presente las coordinadoras de las dos tecnicaturas, Yamil Alvarado (Tecnicatura Superior en Desarrollo Web y Aplicaciones Digitales) y Jorgelina G. Rodriguez (Tecnicatura Superior en Desarrollo de Software)
-- **Enlace a la grabación:** [Link](https://www.youtube.com/watch?v=0rlyh7tao7U)
+  - **Participantes:** Nahuel Argandoña, Delfina Aricoma, Cristian Vargas, Victoria Urcola y Denisse Sabeff. Estuvieron presente las coordinadoras de las dos tecnicaturas, Yamil Alvarado (Tecnicatura Superior en Desarrollo Web y Aplicaciones Digitales) y Jorgelina G. Rodriguez (Tecnicatura Superior en Desarrollo de Software)
+  - **Enlace a la grabación:** [Link](https://www.youtube.com/watch?v=0rlyh7tao7U)
 
 - **Fecha:** 01/10/2025  
-- **Participantes:** Delfina Aricoma - Nahuel Argandoña - Francisco Toro - Pamela Ponce - Gonzalo Olmedo, Cristian Vargas y Denisse Sabeff
-- **Enlace a la grabación:** [Link](https://youtu.be/_xjvQoza5nE)
+  - **Participantes:** Delfina Aricoma - Nahuel Argandoña - Francisco Toro - Pamela Ponce - Gonzalo Olmedo, Cristian Vargas y Denisse Sabeff
+  - **Enlace a la grabación:** [Link](https://youtu.be/_xjvQoza5nE)
 
 ---
 
 ## Retrospectiva
 - **Fecha:** 16/09/2025
-- **Participantes:** Nahuel Argandoña, Francisco Toro, Gonzalo Olmedo, Guadalupe Padín Rojas, Victoria Urcola, Cristian Vargas y Denisse Sabeff 
-- **Enlace a la grabación:** [Link](https://www.youtube.com/watch?v=K_F9IBu7Qyo)  
+  - **Participantes:** Nahuel Argandoña, Francisco Toro, Gonzalo Olmedo, Guadalupe Padín Rojas, Victoria Urcola, Cristian Vargas y Denisse Sabeff 
+  - **Enlace a la grabación:** [Link](https://www.youtube.com/watch?v=K_F9IBu7Qyo)  
 
 - **Fecha:** 01/10/2025
-- **Participantes:** Nahuel Argandoña, Francisco Toro, Gonzalo Olmedo, Guadalupe Padín Rojas, Delfina Aricoma, Pamela Ponce y Denisse Sabeff 
-- **Enlace a la grabación:** [Link](https://www.youtube.com/watch?v=Av_kW4qCPpw)  
+  - **Participantes:** Nahuel Argandoña, Francisco Toro, Gonzalo Olmedo, Guadalupe Padín Rojas, Delfina Aricoma, Pamela Ponce y Denisse Sabeff 
+  - **Enlace a la grabación:** [Link](https://www.youtube.com/watch?v=Av_kW4qCPpw)  
 
