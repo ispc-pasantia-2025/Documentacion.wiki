@@ -1,0 +1,37 @@
+# Objetivo del Sprint 5
+Finalizar las secciones pendientes del sitio correspondientes al Área Académica, asegurando la correcta integración con la estructura general y la coherencia visual del proyecto. Realizar una revisión completa de de la versión mobile de toda la página, optimizando el diseño y la experiencia de usuario. Refactorizar componentes y eliminar elementos en desuso para mejorar el rendimiento del sitio.
+
+
+
+## [Equipo de trabajo](https://docs.google.com/document/d/1KpV73_k7uw7i6QOOcmU0WQkYQcmuNzWLlzPVpqBA9o0/edit?tab=t.0#heading=h.jum8fte3ec54)
+
+
+
+## [Cronograma Ajustado según avance real](https://docs.google.com/document/d/1KpV73_k7uw7i6QOOcmU0WQkYQcmuNzWLlzPVpqBA9o0/edit?tab=t.0#heading=h.hkg9an8s6vxk)
+
+
+### Ceremonias de Scrum:
+## [Registro de scrum dailies](https://docs.google.com/document/d/1KpV73_k7uw7i6QOOcmU0WQkYQcmuNzWLlzPVpqBA9o0/edit?tab=t.0#heading=h.3puv6b5e96kz)
+
+## Avances y Entregables:
+**Historia de usuario 1:** Como visitante del sitio quiero acceder a una página de inicio clara y organizada del sitio de DGES para consultar las novedades y noticias y encontrar rápidamente concursos, información educativa y documentos oficiales que necesito.
+
+**Historia de usuario 4:** Como usuario visitante del sitio quiero visualizar de forma unificada la información institucional de la DGES para verla de manera clara, jerárquica y ordenada.
+
+**Historia de usuario 5:** Como estudiante o aspirante a estudiante quiero acceder fácilmente a información unificada sobre institutos y carreras de la DGES, para tomar decisiones informadas sobre mi formación académica.
+
+**Historia de usuario 6:** Como docente o aspirante a docente quiero acceder fácilmente a información sobre concursos, vacancias y trámites relacionados para gestionar mi carrera profesional en la DGES.
+
+## Métricas del sprint:
+Gráfico Burndown Chart que muestra la evolución de la carga de trabajo diaria en horas, comparando la carga ideal con la carga real durante el sprint.
+### [Sprint 5 - burndown chart](https://docs.google.com/spreadsheets/d/1jMeUvdG_YoYHzzjZ7uGUDEpnnvIdACJNvA5NcQDlcl0/edit?usp=sharing)
+
+## Review 
+Reunión con el cliente: **/**/2025
+
+### [Acta de review](A cargar)
+
+## Retrospective
+Reunión de equipo: **/**/2025
+### [PDF](A cargar)
+### [PADLET](https://padlet.com/denissesabeff/retrospective-otsvokiv8sfgzj6j)
