@@ -1,5 +1,5 @@
 # Objetivo del Sprint 3
-Rediseño de la seccion institucional de la DGES, destacando las secciones clave del sitio para facilitar la navegación y aumentar la interacción del usuario con los contenidos más relevantes, investigar y recolectar información sobre la confección de las noticias del sitio y finalizar las tareas re-abiertas del sprint anterior
+Implementar el Centro de Noticias de la DGES, garantizando accesibilidad y usabilidad en la visualización de novedades institucionales. Completar la integración de las páginas del equipo técnico con la nueva plantilla diseñada, optimizar la navegación general del sitio, implementar el formulario de contacto y el área de inspecciones, priorizando la accesibilidad y la actualización dinámica de la información
 
 
 
@@ -22,7 +22,7 @@ Rediseño de la seccion institucional de la DGES, destacando las secciones clave
 
 ## Métricas del sprint:
 Gráfico Burndown Chart que muestra la evolución de la carga de trabajo diaria en horas, comparando la carga ideal con la carga real durante el sprint.
-### [Sprint 3 - burndown chart](https://docs.google.com/spreadsheets/d/15ykuvvzppKPxH3kfldas_hq22UnXngZlfS_L1SjImzc/edit?usp=sharing)
+### [Sprint 3 - burndown chart](https://docs.google.com/spreadsheets/d/1irfCPQmI8QDhkpH1guDfV2wK96MiEXdqUFKYoMR6FNY/edit?gid=1798955325#gid=1798955325)
 
 ## Review 
 Reunión con el cliente: 01/10/2025
