@@ -27,11 +27,11 @@ Gráfico Burndown Chart que muestra la evolución de la carga de trabajo diaria 
 ### [Sprint 5 - burndown chart](https://docs.google.com/spreadsheets/d/1jMeUvdG_YoYHzzjZ7uGUDEpnnvIdACJNvA5NcQDlcl0/edit?usp=sharing)
 
 ## Review 
-Reunión con el cliente: **/**/2025
+Reunión con el cliente: 03/11/2025
 
 ### [Acta de review](A cargar)
 
 ## Retrospective
-Reunión de equipo: **/**/2025
+Reunión de equipo: 03/11/2025
 ### [PDF](A cargar)
 ### [PADLET](https://padlet.com/denissesabeff/retrospective-otsvokiv8sfgzj6j)
