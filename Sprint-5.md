@@ -24,7 +24,7 @@ Finalizar las secciones pendientes del sitio correspondientes al Área Académic
 
 ## Métricas del sprint:
 Gráfico Burndown Chart que muestra la evolución de la carga de trabajo diaria en horas, comparando la carga ideal con la carga real durante el sprint.
-### [Sprint 5 - burndown chart](https://docs.google.com/spreadsheets/d/1jMeUvdG_YoYHzzjZ7uGUDEpnnvIdACJNvA5NcQDlcl0/edit?usp=sharing)
+### [Sprint 5 - burndown chart](https://docs.google.com/spreadsheets/d/1irfCPQmI8QDhkpH1guDfV2wK96MiEXdqUFKYoMR6FNY/edit?gid=333151625#gid=333151625)
 
 ## Review 
 Reunión con el cliente: 03/11/2025
