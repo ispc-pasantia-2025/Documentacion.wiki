@@ -33,5 +33,5 @@ Reunión con el cliente: 03/11/2025
 
 ## Retrospective
 Reunión de equipo: 03/11/2025
-### [PDF](A cargar)
+### [PDF](https://banksy.padletcdn.com/export/pdf?delay=1000&eurl=JTdwcxIZwvo%2BOun%2F7uStBgt8M6asuVoF%2BVrPBC%2FBX%2BlYl4H4uI7Pq65jBv1o6XwiceOFV%2FUUQXXBwJejNnIQBwRpyz6khJwutZPh2NV70piHZehH3unCGKvqrJ3uuNjW0lhDASphoo4Ttnb1we0Rj71wMo%2B8obtN%2FQsdC%2Blmye1Uwx1ZOZHclYPQDZeeEl4W&filename=Padlet+-+RETROSPECTIVE&margin_bottom=28&margin_left=32&margin_right=32&margin_top=28&orientation=portrait&page_size=a4&timeout=25000&wait_for_selector=)
 ### [PADLET](https://padlet.com/denissesabeff/retrospective-otsvokiv8sfgzj6j)
