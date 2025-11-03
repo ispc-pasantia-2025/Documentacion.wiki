@@ -22,7 +22,7 @@ Consolidar la unificación de estilos y criterios de diseño del sitio DGES medi
 
 ## Métricas del sprint:
 Gráfico Burndown Chart que muestra la evolución de la carga de trabajo diaria en horas, comparando la carga ideal con la carga real durante el sprint.
-### [Sprint 4 - burndown chart](https://docs.google.com/spreadsheets/d/1lTuulD1G9NW3qwwgrSt6C7knZAmFQfJrusnbTH-adRM/edit?usp=sharing)
+### [Sprint 4 - burndown chart](https://docs.google.com/spreadsheets/d/1irfCPQmI8QDhkpH1guDfV2wK96MiEXdqUFKYoMR6FNY/edit?gid=59189697#gid=59189697)
 
 ## Review 
 Reunión con el cliente: 17/10/2025
