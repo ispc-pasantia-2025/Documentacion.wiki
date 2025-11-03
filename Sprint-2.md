@@ -20,7 +20,7 @@ Rediseño de la seccion institucional de la DGES, destacando las secciones clave
 
 ## Métricas del sprint:
 Gráfico Burndown Chart que muestra la evolución de la carga de trabajo diaria en horas, comparando la carga ideal con la carga real durante el sprint.
-### [Sprint 2 - burndown chart](https://docs.google.com/spreadsheets/d/1XhzHingJ-nHcQJcyK6HhGszukMfUa6SHeUWQJvH3rs4/edit?usp=sharing)
+### [Sprint 2 - burndown chart](https://docs.google.com/spreadsheets/d/1irfCPQmI8QDhkpH1guDfV2wK96MiEXdqUFKYoMR6FNY/edit?gid=217560623#gid=217560623)
 
 ## Review 
 Reunión con el cliente: 16/09/2025
