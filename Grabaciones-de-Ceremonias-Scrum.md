@@ -24,6 +24,11 @@ A partir del **28/08/2025** se comenzarán a registrar en este apartado todas la
 - **Fecha:** 20/10/2025  
 - **Participantes:** Nahuel Argandoña, Francisco Toro, Guadalupe Padín Rojas, Pamela Ponce, Gonzalo Olmedo, Cristian Vargas y Denisse Sabeff
 - [**Enlace a la grabación**](https://www.youtube.com/watch?v=72JLOAo1jyI)
+
+### Sprint 6
+- **Fecha:** 05/11/2025  
+- **Participantes:** Nahuel Argandoña, Gonzalo Olmedo, Delfina Aricoma, Pamela Ponce, Cristian Vargas, Victoria Urcola y Denisse Sabeff
+- [**Enlace a la grabación**](A cargar)
 ---
 
 ## Daily Meetings
