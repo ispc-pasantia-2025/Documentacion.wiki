@@ -21,3 +21,5 @@
 [Sprint 4](https://github.com/ispc-pasantia-2025/Documentacion/wiki/Sprint-4)
 
 [Sprint 5](https://github.com/ispc-pasantia-2025/Documentacion/wiki/Sprint-5)
+
+[Sprint 6](https://github.com/ispc-pasantia-2025/Documentacion/wiki/Sprint-6)
