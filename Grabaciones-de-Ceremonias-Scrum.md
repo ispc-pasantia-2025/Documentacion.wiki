@@ -28,7 +28,7 @@ A partir del **28/08/2025** se comenzarán a registrar en este apartado todas la
 ### Sprint 6
 - **Fecha:** 05/11/2025  
 - **Participantes:** Nahuel Argandoña, Gonzalo Olmedo, Guadalupe Padín Rojas, Delfina Aricoma, Pamela Ponce, Cristian Vargas, Victoria Urcola y Denisse Sabeff
-- [**Enlace a la grabación**](A cargar)
+- [**Enlace a la grabación**](https://www.youtube.com/watch?v=S--lkD3I-7w)
 ---
 
 ## Daily Meetings
