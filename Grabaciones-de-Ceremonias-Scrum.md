@@ -27,7 +27,7 @@ A partir del **28/08/2025** se comenzarán a registrar en este apartado todas la
 
 ### Sprint 6
 - **Fecha:** 05/11/2025  
-- **Participantes:** Nahuel Argandoña, Gonzalo Olmedo, Delfina Aricoma, Pamela Ponce, Cristian Vargas, Victoria Urcola y Denisse Sabeff
+- **Participantes:** Nahuel Argandoña, Gonzalo Olmedo, Guadalupe Padín Rojas, Delfina Aricoma, Pamela Ponce, Cristian Vargas, Victoria Urcola y Denisse Sabeff
 - [**Enlace a la grabación**](A cargar)
 ---
 
@@ -52,8 +52,8 @@ A partir del **28/08/2025** se comenzarán a registrar en este apartado todas la
   - 22/10/2025 → [enlace a la grabación](https://www.youtube.com/watch?v=0DiBp8kyXNY)
   - 24/10/2025 → [enlace a la grabación](https://www.youtube.com/watch?v=0BZpGMu210Q)
   - 27/10/2025 → [enlace a la grabación](https://www.youtube.com/watch?v=YCoUmoeOT6M)
-  - 29/10/2025 → [enlace a la grabación](A cargar)
-  - 31/10/2025 → [enlace a la grabación](A cargar)
+  - 29/10/2025 → [enlace a la grabación](https://www.youtube.com/watch?v=TG7TlmztpFA)
+  - 31/10/2025 → [enlace a la grabación](https://www.youtube.com/watch?v=PdcDB8JyTs0)
 
 ---
 
@@ -68,7 +68,7 @@ A partir del **28/08/2025** se comenzarán a registrar en este apartado todas la
 
 - **Fecha:** 17/10/2025  
   - **Participantes:** Nahuel Argandoña - Pamela Ponce - Victoria Urcola - Cristian Vargas y Denisse Sabeff
-  - **Enlace a la grabación:** [Link]()
+  - **Enlace a la grabación:** [Link](https://www.youtube.com/watch?v=8W96tkI1UaU)
 
 - **Fecha:** 03/11/2025  
   - **Participantes:** Nahuel Argandoña -  Victoria Urcola - Cristian Vargas y Denisse Sabeff
@@ -87,7 +87,7 @@ A partir del **28/08/2025** se comenzarán a registrar en este apartado todas la
 
 - **Fecha:** 17/10/2025
   - **Participantes:** Nahuel Argandoña, Francisco Toro, Gonzalo Olmedo, Guadalupe Padín Rojas, Delfina Aricoma, Pamela Ponce, Cristian Vargas, Victoria Urcola y Denisse Sabeff 
-  - **Enlace a la grabación:** [Link]()  
+  - Grabación no disponible por error técnico (Falla de OBS)  
 
 - **Fecha:** 03/11/2025
   - **Participantes:** Nahuel Argandoña, Francisco Toro, Guadalupe Padín Rojas, Pamela Ponce, Cristian Vargas, Victoria Urcola y Denisse Sabeff 
