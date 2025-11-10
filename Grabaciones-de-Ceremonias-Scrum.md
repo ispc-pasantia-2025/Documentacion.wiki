@@ -54,7 +54,7 @@ A partir del **28/08/2025** se comenzarán a registrar en este apartado todas la
   - 27/10/2025 → [enlace a la grabación](https://www.youtube.com/watch?v=YCoUmoeOT6M)
   - 29/10/2025 → [enlace a la grabación](https://www.youtube.com/watch?v=TG7TlmztpFA)
   - 31/10/2025 → [enlace a la grabación](https://www.youtube.com/watch?v=PdcDB8JyTs0)
-  - 07/11/2025 → [enlace a la grabación](#)
+  - 07/11/2025 → [enlace a la grabación](A cargar)
 
 
 
