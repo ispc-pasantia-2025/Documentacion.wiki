@@ -30,7 +30,7 @@ Gráfico Burndown Chart que muestra la evolución de la carga de trabajo diaria 
 ## Review 
 Reunión con el cliente: 19/11/2025
 
-### [Acta de review](A cargar)
+### [Acta de review](https://docs.google.com/document/d/1TxGBofK9zTJHGbuuPMLXZ-fNPSyne_XCR6gn2Rv0eoo/edit?usp=sharing)
 
 ## Retrospective
 Reunión de equipo: 19/11/2025
