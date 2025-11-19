@@ -58,6 +58,7 @@ A partir del **28/08/2025** se comenzarán a registrar en este apartado todas la
   - 10/11/2025 → [enlace a la grabación](https://www.youtube.com/watch?v=JgsukJzhbO8)
   - 12/11/2025 → [enlace a la grabación](https://www.youtube.com/watch?v=4jNp2Vo5dX4)
   - 14/11/2025 → [enlace a la grabación](https://www.youtube.com/watch?v=uCVjxY6PWLQ)
+  - 17/11/2025 → [enlace a la grabación](https://www.youtube.com/watch?v=afGbnuYO4KE)
 
 
 ---
@@ -79,6 +80,10 @@ A partir del **28/08/2025** se comenzarán a registrar en este apartado todas la
   - **Participantes:** Nahuel Argandoña -  Victoria Urcola - Cristian Vargas y Denisse Sabeff
   - **Enlace a la grabación:** [Link](https://youtu.be/VjDB1BE02fk)
 
+- **Fecha:** 19/11/2025  
+  - **Participantes:** 
+  - **Enlace a la grabación:** [Link](A cargar)
+
 ---
 
 ## Retrospectiva
@@ -97,3 +102,7 @@ A partir del **28/08/2025** se comenzarán a registrar en este apartado todas la
 - **Fecha:** 03/11/2025
   - **Participantes:** Nahuel Argandoña, Francisco Toro, Guadalupe Padín Rojas, Pamela Ponce, Cristian Vargas, Victoria Urcola y Denisse Sabeff 
   - **Enlace a la grabación:** [Link](https://www.youtube.com/watch?v=tleI4Azi-RE&feature=youtu.be)
+
+- **Fecha:** 19/11/2025  
+  - **Participantes:** 
+  - **Enlace a la grabación:** [Link](A cargar)
