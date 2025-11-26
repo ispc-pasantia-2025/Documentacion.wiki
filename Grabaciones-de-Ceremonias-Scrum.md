@@ -82,7 +82,7 @@ A partir del **28/08/2025** se comenzarán a registrar en este apartado todas la
 
 - **Fecha:** 19/11/2025  
   - **Participantes:*Pamela Ponce, Nahuel Argandoña, Cristian Vargas y Denisse Sabeff.  Estuvo presente la coordinadora Yamil Alvarado (Tecnicatura Superior en Desarrollo Web y Aplicaciones Digitales)* 
-  - **Enlace a la grabación:** [Link](A cargar)
+  - **Enlace a la grabación:** [Link](https://youtu.be/Sydd2TBbP8c?si=QucdoFRG6JEet4G8)
 
 ---
 
